@@ -107,10 +107,10 @@ mkdir foldername             # create a new folder
 
 ---
 
-## 🔁 Quick Revision Checklist
-- [ ] `let` = changeable, `const` = fixed
-- [ ] `var` leaks out of blocks — avoid it
-- [ ] JS is dynamically typed — no explicit type declarations
+## 🔁 Quick Revision Checklist 
+- [yes] `let` = changeable, `const` = fixed
+- [✅] `var` leaks out of blocks — avoid it
+- [✅] JS is dynamically typed — no explicit type declarations
 - [ ] Node.js = V8 engine + extra powers (not a language)
 - [ ] NPM = registry + installer + manager
 - [ ] Git tracks history locally, GitHub stores it online
