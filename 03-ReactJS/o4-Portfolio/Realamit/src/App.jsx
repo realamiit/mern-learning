@@ -103,13 +103,13 @@ function App() {
 
           <LinkItem
             icon="👨🏻‍💻"
-            title="Arsh Tiwari"
+            title="Amit Gupta"
             url="https://x.com/"
           />
 
           <LinkItem
             icon="👩🏻"
-            title="Priyanshi Bothra"
+            title="She Is Gupta"
             url="https://x.com/"
           />
 
@@ -120,13 +120,13 @@ function App() {
 
           <LinkItem
             icon="👨🏻‍💻"
-            title="Portfolio, Arsh"
+            title="Portfolio, Amit"
             url="https://example.com"
           />
 
           <LinkItem
             icon="👩🏻‍💻"
-            title="Portfolio, Priyanshi"
+            title="Portfolio, She"
             url="https://example.com"
           />
 
@@ -137,13 +137,13 @@ function App() {
 
           <LinkItem
             icon="🐙"
-            title="Arsh Tiwari · GitHub"
+            title="Amit Gupta · GitHub"
             url="https://github.com/"
           />
 
           <LinkItem
             icon="💻"
-            title="Priyanshi Bothra · GitHub"
+            title="She Gupta · GitHub"
             url="https://github.com/"
           />
 
@@ -154,13 +154,13 @@ function App() {
 
           <LinkItem
             icon="⚫"
-            title="Leetcode, Arsh"
+            title="Leetcode, Amit"
             url="https://leetcode.com/"
           />
 
           <LinkItem
             icon="⚫"
-            title="Leetcode, Priyanshi"
+            title="Leetcode, She"
             url="https://leetcode.com/"
           />
 
